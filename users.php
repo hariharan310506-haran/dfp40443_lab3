@@ -4,6 +4,6 @@
 return [
     'ali@example.com' => [
         'name' => 'Ali bin Abu',
-        'hash' => '$2y$10$qurX9zWDYzU/GxqYqFw9TOiSHCPVdR5glM8HEvPTqZrhYc9dobgQW',
+        'hash' => '$2y$10$P8juVxZOwiykWizwueTSOuYcOXzifz6pxZcN36yQEqVur9YK78SKa',
     ],
 ];
